@@ -1,0 +1,6 @@
+# Never commit trained vaults or user content
+*vault*/
+blueprints/
+.env
+.DS_Store
+dist/
