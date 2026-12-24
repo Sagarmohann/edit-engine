@@ -3,7 +3,7 @@
 ## Setup & hosts
 
 **Which agents does it work on?**
-Any [Agent Skills](https://agentskills.io) host whose agent can read images — Claude Code, Cursor, Codex, Antigravity, Gemini CLI, GitHub Copilot, and 50+ more. Install: `npx skills add sagarmohansingh02-cloud/edit-engine -g`.
+Any [Agent Skills](https://agentskills.io) host whose agent can read images — Claude Code, Cursor, Codex, Antigravity, Gemini CLI, GitHub Copilot, and 50+ more. Install: `npx skills add Sagarmohann/edit-engine -g`.
 
 **Why do I also need the claude-video skill?**
 edit-engine is the brain; it needs eyes. The [claude-video](https://github.com/bradautomates/claude-video) `/watch` skill handles downloading (yt-dlp), frame extraction (ffmpeg), and transcripts (captions/Whisper). Any equivalent watching skill works — the engine just needs frames + a timestamped transcript.

@@ -4,9 +4,9 @@ version: "0.2.0"
 description: Train your AI agent on any editing style. Give it reference videos you love — it watches them frame by frame and builds a private, compounding style vault (Obsidian-compatible markdown) capturing how that editor cuts, paces, animates, grades, and mixes. Trigger with "train on this style", "learn this editing style", "study how this is edited", or /train-style.
 argument-hint: "<style-name> <video-url-or-path> [more videos...]"
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep, AskUserQuestion
-homepage: https://github.com/sagarmohansingh02-cloud/edit-engine
-repository: https://github.com/sagarmohansingh02-cloud/edit-engine
-author: sagarmohansingh02-cloud
+homepage: https://github.com/Sagarmohann/edit-engine
+repository: https://github.com/Sagarmohann/edit-engine
+author: Sagarmohann
 license: MIT
 user-invocable: true
 ---
@@ -64,8 +64,8 @@ If no watch-type skill is available, say so plainly and recommend installing the
 
 Use these when they are installed and the reference is a local file. The watch skill leaves a downloaded copy; if you can't find one, ask the user for a file.
 
-- **video-to-after-effects** (`npx skills add sagarmohansingh02-cloud/video-to-after-effects -g`): `start` lists every cut with its exact time, which gives real shot lengths. `track` measures one move and fits its ease curve.
-- **agent-ears** (`npx skills add sagarmohansingh02-cloud/agent-ears -g`): `listen` gives hits, tempo, loudness and silence. Compare the hits with the cut times to see whether the edit follows the music.
+- **video-to-after-effects** (`npx skills add Sagarmohann/video-to-after-effects -g`): `start` lists every cut with its exact time, which gives real shot lengths. `track` measures one move and fits its ease curve.
+- **agent-ears** (`npx skills add Sagarmohann/agent-ears -g`): `listen` gives hits, tempo, loudness and silence. Compare the hits with the cut times to see whether the edit follows the music.
 
 Mark each number `measured` or `estimated`. Without these tools, shot lengths come from frame timestamps and are estimates. Without agent-ears, file only what the transcript and picture prove about sound, and say the sound page is thin. Never describe music or effects you have not measured.
 

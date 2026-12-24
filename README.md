@@ -12,7 +12,7 @@ You make the edit in whatever you use: Premiere Pro, After Effects, DaVinci Reso
 ## Install
 
 ```bash
-npx skills add sagarmohansingh02-cloud/edit-engine -g
+npx skills add Sagarmohann/edit-engine -g
 npx skills add bradautomates/claude-video -g --skill watch
 ```
 
@@ -21,8 +21,8 @@ The second one lets your agent watch videos, and training needs it. You also nee
 Two optional skills replace estimates with measurements:
 
 ```bash
-npx skills add sagarmohansingh02-cloud/video-to-after-effects -g   # exact cuts and ease curves
-npx skills add sagarmohansingh02-cloud/agent-ears -g               # hits, tempo, loudness, silence
+npx skills add Sagarmohann/video-to-after-effects -g   # exact cuts and ease curves
+npx skills add Sagarmohann/agent-ears -g               # hits, tempo, loudness, silence
 ```
 
 ## Use it
@@ -84,7 +84,7 @@ Bug reports from real edits help most. See [CONTRIBUTING](CONTRIBUTING.md).
 
 ## Credits
 
-Made by [Sagarmohan](https://github.com/sagarmohansingh02-cloud). The watch skill is [claude-video](https://github.com/bradautomates/claude-video) by Brad Bonanno.
+Made by [Sagarmohan](https://github.com/Sagarmohann). The watch skill is [claude-video](https://github.com/bradautomates/claude-video) by Brad Bonanno.
 
 ## License
 

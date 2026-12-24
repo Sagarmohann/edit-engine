@@ -4,9 +4,9 @@ version: "0.2.0"
 description: Turn a script or raw footage into a complete edit blueprint in a style your agent was trained on. Produces the full editing decision document — timeline, cut list, graphics briefs, captions, sound design — grounded in your private style vault. Trigger with "edit this in <style>", "make the blueprint", "how should I cut this", or /edit-blueprint.
 argument-hint: "<style-name> <script-path-or-footage> [notes]"
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep, AskUserQuestion
-homepage: https://github.com/sagarmohansingh02-cloud/edit-engine
-repository: https://github.com/sagarmohansingh02-cloud/edit-engine
-author: sagarmohansingh02-cloud
+homepage: https://github.com/Sagarmohann/edit-engine
+repository: https://github.com/Sagarmohann/edit-engine
+author: Sagarmohann
 license: MIT
 user-invocable: true
 ---

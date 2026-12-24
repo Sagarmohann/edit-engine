@@ -27,7 +27,7 @@ The skill delegates watching to a companion video skill (e.g. [claude-video](htt
 - pulls a **timestamped transcript** (native captions first, Whisper fallback),
 - extracts **scene-change frames** — one JPEG per visual event, timestamped.
 
-Frames and words can't give exact cut times, eases or anything about sound. Two optional tools measure those: [video-to-after-effects](https://github.com/sagarmohansingh02-cloud/video-to-after-effects) for cuts and moves, [agent-ears](https://github.com/sagarmohansingh02-cloud/agent-ears) for hits, tempo, loudness and silence. Measured numbers are marked `measured` in the vault; everything else is marked `estimated`.
+Frames and words can't give exact cut times, eases or anything about sound. Two optional tools measure those: [video-to-after-effects](https://github.com/Sagarmohann/video-to-after-effects) for cuts and moves, [agent-ears](https://github.com/Sagarmohann/agent-ears) for hits, tempo, loudness and silence. Measured numbers are marked `measured` in the vault; everything else is marked `estimated`.
 
 Style study runs at the highest frame detail available, because editing style lives *between* sparse frames: a 6-frame whip transition or a 4-frame text pop simply doesn't exist at low sampling rates. The agent reports the frame count and rough token cost, and you choose full or sampled reading.
 
