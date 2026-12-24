@@ -84,7 +84,7 @@ Bug reports from real edits help most. See [CONTRIBUTING](CONTRIBUTING.md).
 
 ## Credits
 
-Made by [Sagarmohan](https://github.com/sagarmohansingh02-cloud), a video editor. The watch skill is [claude-video](https://github.com/bradautomates/claude-video) by Brad Bonanno.
+Made by [Sagarmohan](https://github.com/sagarmohansingh02-cloud). The watch skill is [claude-video](https://github.com/bradautomates/claude-video) by Brad Bonanno.
 
 ## License
 
