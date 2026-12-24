@@ -1,6 +1,6 @@
 ---
 name: train-style
-version: "0.1.0"
+version: "0.2.0"
 description: Train your AI agent on any editing style. Give it reference videos you love — it watches them frame by frame and builds a private, compounding style vault (Obsidian-compatible markdown) capturing how that editor cuts, paces, animates, grades, and mixes. Trigger with "train on this style", "learn this editing style", "study how this is edited", or /train-style.
 argument-hint: "<style-name> <video-url-or-path> [more videos...]"
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep, AskUserQuestion
@@ -50,7 +50,7 @@ If the style already exists in `styles/`, this is a **compounding run**: you wil
 
 ## Step 2 — Watch the reference (the eyes)
 
-Use the **watch** skill if installed (check for a `watch` skill / `/watch` command in your harness; companion install: `npx skills add sagarmohansingh02-cloud/claude-video -g`).
+Use the **watch** skill if installed (check for a `watch` skill / `/watch` command in your harness; companion install: `npx skills add bradautomates/claude-video -g --skill watch`).
 
 Style study needs visual density — cuts, transitions, and graphic pops live between sparse frames:
 
@@ -60,16 +60,25 @@ Style study needs visual density — cuts, transitions, and graphic pops live be
 
 If no watch-type skill is available, say so plainly and recommend installing the companion. Captions-only training is NOT style training (you'd be blind to the visuals); offer it only as a last resort and label the resulting pages `fidelity: transcript-only`.
 
+### Measure what frames can't show
+
+Use these when they are installed and the reference is a local file. The watch skill leaves a downloaded copy; if you can't find one, ask the user for a file.
+
+- **video-to-after-effects** (`npx skills add sagarmohansingh02-cloud/video-to-after-effects -g`): `start` lists every cut with its exact time, which gives real shot lengths. `track` measures one move and fits its ease curve.
+- **agent-ears** (`npx skills add sagarmohansingh02-cloud/agent-ears -g`): `listen` gives hits, tempo, loudness and silence. Compare the hits with the cut times to see whether the edit follows the music.
+
+Mark each number `measured` or `estimated`. Without these tools, shot lengths come from frame timestamps and are estimates. Without agent-ears, file only what the transcript and picture prove about sound, and say the sound page is thin. Never describe music or effects you have not measured.
+
 ## Step 3 — Analyze like an editor
 
 As you read frames in timestamp order, extract observations along **six dimensions**. Every observation must be pinned to evidence: `(<video-id> @ MM:SS)`. No vibes without receipts.
 
 1. **Hook & structure** — the first 5/15/30 seconds: what's shown, what's promised, cold-open vs title-first; overall arc (sections, beats, payoff placement, loops opened/closed).
-2. **Pacing & cuts** — average shot length by section (estimate from frame timestamps), where cuts land relative to speech (on the word? mid-word? on the beat?), rhythm changes at emotional peaks, use of speed ramps / jump cuts / holds.
+2. **Pacing & cuts** — average shot length by section (from the measured cut list, else estimated from frame timestamps), where cuts land relative to speech (on the word? mid-word? on the beat?), rhythm changes at emotional peaks, use of speed ramps / jump cuts / holds.
 3. **Transitions** — the actual vocabulary used: hard cuts, whips, match cuts, zooms, morphs; how many frames each takes; when each type appears (section changes vs within-scene).
 4. **Typography & graphics** — fonts/weights/casing, how text enters and exits (frame counts on pops/slides), lower-third conventions, diagram/chart style, screen layout patterns, emoji/sticker usage.
 5. **Color & grade** — palette, LUT feel, contrast, how grade shifts between segment types (talking head vs b-roll vs archival), background treatments.
-6. **Sound design** — from the transcript + visible cues: music placement, beat-synced cuts, SFX conventions (whooshes on transitions, pops on graphics), silence as a device, ducking patterns.
+6. **Sound design** — from the agent-ears report, else only what the transcript and picture prove: music placement, beat-synced cuts, SFX conventions (whooshes on transitions, pops on graphics), silence as a device, ducking patterns.
 
 Also maintain a **signature moves** list: the 3–7 recognizable habits that make this style THIS style — the things you'd copy first to fake it convincingly.
 

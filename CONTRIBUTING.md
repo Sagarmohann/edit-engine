@@ -18,7 +18,7 @@ PRs that break these won't be merged:
 - **Sharper skill instructions.** Tighter analysis prompts in `train-style/SKILL.md`, better decision procedures in `edit-blueprint/SKILL.md`.
 - **Template improvements.** Better page structures in `skills/*/templates/` — but keep frontmatter fields backward-compatible; existing vaults must keep working.
 - **Docs.** Clearer guides, honest FAQ answers, translations.
-- **Roadmap items.** See README → Roadmap; open an issue before building something large.
+- **Larger ideas.** Open an issue before building something large.
 
 ## How to contribute
 

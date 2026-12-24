@@ -19,7 +19,7 @@ Each claim pinned to evidence. Integrate across sources — strengthen repeats (
 - ⚠️ CONTRADICTION: <old claim> (src A) vs <new claim> (src B) — <what changed / when>
 
 ## Numbers
-Measured or estimated quantities (shot lengths, frame counts on animations, section durations). Averages across sources with per-source values kept.
+Measured or estimated quantities (shot lengths, frame counts on animations, section durations). Averages across sources with per-source values kept. Mark each one `measured` or `estimated`.
 
 ## How to reproduce
 Concrete instructions an editor (human or agent) could follow to fake this dimension of the style.

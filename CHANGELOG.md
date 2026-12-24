@@ -2,6 +2,20 @@
 
 All notable changes to edit-engine. Format follows [Keep a Changelog](https://keepachangelog.com); versioning is semver on the skills' `version:` frontmatter.
 
+## [0.2.0] — 2026-12-24
+
+### Added
+- `train-style` can use measured cut times, ease curves and sound, through the optional video-to-after-effects and agent-ears skills.
+- Every number in the vault is marked `measured` or `estimated`.
+- `edit-blueprint` places cuts on measured hits when the music is chosen.
+
+### Changed
+- `train-style` no longer describes sound it has not measured. Before, it inferred sound from the transcript.
+- The watch companion is now installed from its original repo, [bradautomates/claude-video](https://github.com/bradautomates/claude-video).
+- Shorter README.
+
+Vaults made with 0.1.0 keep working. Their unmarked numbers count as estimates.
+
 ## [0.1.0] — 2026-07-23
 
 Initial release.

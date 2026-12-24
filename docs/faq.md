@@ -6,7 +6,7 @@
 Any [Agent Skills](https://agentskills.io) host whose agent can read images — Claude Code, Cursor, Codex, Antigravity, Gemini CLI, GitHub Copilot, and 50+ more. Install: `npx skills add sagarmohansingh02-cloud/edit-engine -g`.
 
 **Why do I also need the claude-video skill?**
-edit-engine is the brain; it needs eyes. The [claude-video](https://github.com/sagarmohansingh02-cloud/claude-video) `/watch` skill handles downloading (yt-dlp), frame extraction (ffmpeg), and transcripts (captions/Whisper). Any equivalent watching skill works — the engine just needs frames + a timestamped transcript.
+edit-engine is the brain; it needs eyes. The [claude-video](https://github.com/bradautomates/claude-video) `/watch` skill handles downloading (yt-dlp), frame extraction (ffmpeg), and transcripts (captions/Whisper). Any equivalent watching skill works — the engine just needs frames + a timestamped transcript.
 
 **Where is my vault? Can I move it?**
 Wherever you chose on first run (default `~/edit-engine-vault`). Location is stored in `~/.config/edit-engine/config`. To move it: move the folder, update the `VAULT_PATH` line.
@@ -28,7 +28,7 @@ Much less — reading the style folder is cheap text; watching raw footage runs 
 Studying published work and writing your own analysis is what every editor does — the engine just does it systematically. It never copies, stores, or redistributes the video content itself; filed pages are original analysis with timestamp citations. Keep vaults private; don't sell or publish a trained imitation of a specific creator's style as a product.
 
 **Does the engine upload anything?**
-No. No telemetry, no cloud. The only network activity is the watch skill downloading videos you asked it to watch, plus optional Whisper API transcription if you configured a key.
+edit-engine itself uploads nothing and has no telemetry. Your agent does send the frames it reads to its own AI provider, as with any image you show it. The other network activity is the watch skill downloading videos you asked it to watch, plus optional Whisper API transcription if you configured a key.
 
 ## Using it
 

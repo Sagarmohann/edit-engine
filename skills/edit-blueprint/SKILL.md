@@ -1,6 +1,6 @@
 ---
 name: edit-blueprint
-version: "0.1.0"
+version: "0.2.0"
 description: Turn a script or raw footage into a complete edit blueprint in a style your agent was trained on. Produces the full editing decision document — timeline, cut list, graphics briefs, captions, sound design — grounded in your private style vault. Trigger with "edit this in <style>", "make the blueprint", "how should I cut this", or /edit-blueprint.
 argument-hint: "<style-name> <script-path-or-footage> [notes]"
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep, AskUserQuestion
@@ -31,7 +31,7 @@ Never invent style claims that aren't in the vault. If the vault is thin on a di
 
 **Script input** (text/markdown): read it fully. Break it into beats — hook candidates, sections, payoffs, emotional peaks.
 
-**Raw footage input** (paths or URLs): watch it with the companion **watch** skill (`npx skills add sagarmohansingh02-cloud/claude-video -g` if missing). Balanced detail is usually enough for raw material review — you're logging content, not studying style. Note usable moments with timestamps: strong takes, b-roll candidates, mistakes to cut around, sync points.
+**Raw footage input** (paths or URLs): watch it with the companion **watch** skill (`npx skills add bradautomates/claude-video -g --skill watch` if missing). Balanced detail is usually enough for raw material review — you're logging content, not studying style. Note usable moments with timestamps: strong takes, b-roll candidates, mistakes to cut around, sync points.
 
 **Both**: map script beats to available footage.
 
@@ -46,7 +46,7 @@ Make the actual decisions, in the loaded style's language. Work section by secti
 3. **Rhythm** — assign per-section pacing from `pacing-cuts` numbers: target average shot length, where the rhythm accelerates, where it holds.
 4. **Cuts** — for footage: a real cut list (in/out timestamps). For script-only: cut points in the narration text (mark the word the cut lands on).
 5. **Graphics** — every graphic gets a brief in the style's `typography-graphics` vocabulary: what appears, at what timestamp/word, how it enters (with frame counts from the vault), how it exits.
-6. **Color & sound** — grade notes per segment type from `color-grade`; music/SFX/silence placement from `sound-design`, beat-synced to the cut list.
+6. **Color & sound** — grade notes per segment type from `color-grade`; music/SFX/silence placement from `sound-design`, beat-synced to the cut list. If the music is chosen and **agent-ears** is installed, measure its tempo and hits and place cuts on those times, not on a guessed beat.
 
 Every non-obvious decision cites its source: `[[<style>/pacing-cuts]]` — so the user can trace WHY the blueprint says what it says, and retrain the dimension if they disagree.
 

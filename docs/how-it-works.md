@@ -22,10 +22,12 @@ The difference from actual ML: **every weight is human-readable**, auditable, an
 
 ### 1. Seeing the video
 
-The skill delegates watching to a companion video skill (e.g. [claude-video](https://github.com/sagarmohansingh02-cloud/claude-video)), which:
+The skill delegates watching to a companion video skill (e.g. [claude-video](https://github.com/bradautomates/claude-video)), which:
 
 - pulls a **timestamped transcript** (native captions first, Whisper fallback),
 - extracts **scene-change frames** — one JPEG per visual event, timestamped.
+
+Frames and words can't give exact cut times, eases or anything about sound. Two optional tools measure those: [video-to-after-effects](https://github.com/sagarmohansingh02-cloud/video-to-after-effects) for cuts and moves, [agent-ears](https://github.com/sagarmohansingh02-cloud/agent-ears) for hits, tempo, loudness and silence. Measured numbers are marked `measured` in the vault; everything else is marked `estimated`.
 
 Style study runs at the highest frame detail available, because editing style lives *between* sparse frames: a 6-frame whip transition or a 4-frame text pop simply doesn't exist at low sampling rates. The agent reports the frame count and rough token cost, and you choose full or sampled reading.
 
@@ -99,4 +101,4 @@ Conventions: YAML frontmatter on every page (queryable via Obsidian Dataview), `
 - The vault lives **outside** the skill install and outside this repo.
 - The skills are instructed never to copy vault content into committed/shared locations.
 - `.gitignore` in this repo blocks `*vault*/` and `blueprints/` as a second line of defense.
-- Nothing is uploaded anywhere. The only network activity is the watch skill downloading videos you asked it to watch (and optional Whisper API transcription, if you configured it).
+- edit-engine uploads nothing itself. Your agent sends the frames it reads to its own AI provider. The other network activity is the watch skill downloading videos you asked it to watch (and optional Whisper API transcription, if you configured it).
